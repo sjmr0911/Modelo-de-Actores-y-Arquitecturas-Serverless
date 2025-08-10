@@ -1,0 +1,1097 @@
+2025.08.10 00:40:52 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 00:41:20 INFO  running 'C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\java.exe -Djline.terminal=jline.UnsupportedTerminal -Dsbt.log.noformat=true -Dfile.encoding=UTF-8 -Dsbt.version=1.11.4 -jar C:\Users\SJ-NET\AppData\Local\Temp\metals1798206851310392068\sbt-launch.jar -Dbloop.export-jar-classifiers=sources bloopInstall'
+2025.08.10 00:41:20 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 00:41:20 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 00:41:22 ERROR [info] [launcher] getting org.scala-sbt sbt 1.11.4  (this may take some time)...
+2025.08.10 00:41:28 ERROR [info] [launcher] getting Scala 2.12.20 (for sbt)...
+2025.08.10 00:41:31 INFO  [info] Updated file C:\Task\microservice-actor-model\project\build.properties: set sbt.version to 1.11.4
+2025.08.10 00:41:31 INFO  [info] welcome to sbt 1.11.4 (Eclipse Adoptium Java 17.0.16)
+2025.08.10 00:41:35 INFO  [info] loading settings for project microservice-actor-model-build-build from metals.sbt...
+2025.08.10 00:41:37 INFO  [info] loading project definition from C:\Task\microservice-actor-model\project\project
+2025.08.10 00:41:41 INFO  [info] loading settings for project microservice-actor-model-build from metals.sbt...
+2025.08.10 00:41:41 INFO  [info] loading project definition from C:\Task\microservice-actor-model\project
+2025.08.10 00:41:48 INFO  [success] Generated .bloop\microservice-actor-model-build.json
+2025.08.10 00:41:48 INFO  [success] Total time: 7 s, completed Aug 10, 2025, 12:41:48 AM
+2025.08.10 00:41:51 INFO  [info] loading settings for project microservice-actor-model from build.sbt...
+2025.08.10 00:41:51 INFO  [info] set current project to microservice-actor-model (in build file:/C:/Task/microservice-actor-model/)
+2025.08.10 00:42:03 INFO  [success] Generated .bloop\microservice-actor-model.json
+2025.08.10 00:42:03 INFO  [success] Generated .bloop\microservice-actor-model-test.json
+2025.08.10 00:42:03 INFO  [success] Total time: 11 s, completed Aug 10, 2025, 12:42:03 AM
+2025.08.10 00:42:03 INFO  time: ran 'sbt bloopInstall' in 42s
+2025.08.10 00:42:03 INFO  Attempting to connect to the build server...
+2025.08.10 00:42:03 INFO  No running Bloop server found, starting one.
+2025.08.10 00:42:05 INFO  Starting compilation server
+2025.08.10 00:42:09 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 00:42:20 INFO  Attempting to connect to the build server...
+2025.08.10 00:42:20 INFO  Found a Bloop server running
+2025.08.10 00:42:20 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 00:42:20 INFO  time: Connected to build server in 17s
+2025.08.10 00:42:20 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 00:42:21 INFO  time: Imported build in 0.8s
+2025.08.10 00:42:23 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 08:52:34 INFO  Created report: Optional[file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java]
+2025.08.10 08:52:39 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+Exception in thread "pool-5-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.$anonfun$onCompilerJobQueue$1(CompilerAccess.scala:207)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:152)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025.08.10 08:53:26 INFO  Shutting down server
+2025.08.10 08:53:26 INFO  shutting down Metals
+2025.08.10 08:53:26 INFO  Shut down connection with build server.
+2025.08.10 08:53:26 INFO  Shut down connection with build server.
+2025.08.10 08:53:51 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 08:54:15 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 08:54:15 INFO  Attempting to connect to the build server...
+2025.08.10 08:54:15 INFO  Found a Bloop server running
+2025.08.10 08:54:16 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 08:54:16 INFO  Attempting to connect to the build server...
+2025.08.10 08:54:16 INFO  Found a Bloop server running
+2025.08.10 08:54:17 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 08:54:16 INFO  time: Connected to build server in 1.29s
+2025.08.10 08:54:17 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 08:54:17 INFO  time: Imported build in 0.54s
+2025.08.10 08:54:22 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 08:54:30 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+2025.08.10 08:54:49 INFO  time: indexed workspace in 28s
+2025.08.10 08:54:58 INFO  time: code lens generation in 6.86s
+2025.08.10 08:54:58 INFO  time: code lens generation in 6.86s
+2025.08.10 08:54:58 INFO  time: code lens generation in 6.86s
+2025.08.10 08:54:58 INFO  time: code lens generation in 6.86s
+2025.08.10 08:54:58 INFO  time: code lens generation in 6.86s
+2025.08.10 08:54:58 INFO  time: code lens generation in 6.86s
+Aug 10, 2025 8:55:24 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+2025.08.10 09:00:40 INFO  Shutting down server
+2025.08.10 09:00:40 INFO  shutting down Metals
+2025.08.10 09:00:41 INFO  Shut down connection with build server.
+2025.08.10 09:00:41 INFO  Shut down connection with build server.
+2025.08.10 09:00:41 ERROR Bloop 'bsp' command exited with code 1. Something may be wrong with the current configuration.
+Running the [1mclean[0m sub-command to clear the working directory and remove caches might help.
+If the error persists, please report the issue as a bug and attach a log with increased verbosity by passing [1m-v -v -v[0m.
+2025.08.10 09:00:40 INFO  Exiting server
+2025.08.10 09:07:06 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 09:07:06 INFO  time: initialize in 0.12s
+2025.08.10 09:07:23 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:07:23 INFO  Attempting to connect to the build server...
+2025.08.10 09:07:23 INFO  Found a Bloop server running
+2025.08.10 09:07:25 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:07:25 INFO  Attempting to connect to the build server...
+2025.08.10 09:07:25 INFO  Found a Bloop server running
+2025.08.10 09:07:25 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:07:26 INFO  time: Connected to build server in 2.52s
+2025.08.10 09:07:25 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 09:07:27 INFO  time: Imported build in 1.03s
+2025.08.10 09:07:30 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 09:07:39 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+Aug 10, 2025 9:07:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 3
+Aug 10, 2025 9:07:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 5
+Aug 10, 2025 9:07:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+Aug 10, 2025 9:07:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 12
+2025.08.10 09:07:44 INFO  Shutting down server
+2025.08.10 09:07:44 INFO  shutting down Metals
+2025.08.10 09:07:44 INFO  Shut down connection with build server.
+2025.08.10 09:07:44 INFO  Shut down connection with build server.
+2025.08.10 09:07:44 INFO  Exiting server
+2025.08.10 09:12:50 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 09:12:50 INFO  time: initialize in 0.2s
+2025.08.10 09:13:13 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:13:19 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:13:19 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+Aug 10, 2025 9:13:20 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 8
+2025.08.10 09:13:20 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:13:20 INFO  Attempting to connect to the build server...
+2025.08.10 09:13:20 INFO  Found a Bloop server running
+2025.08.10 09:13:20 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:13:21 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+Aug 10, 2025 9:13:21 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 9
+Aug 10, 2025 9:13:21 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+2025.08.10 09:13:21 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:13:21 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:13:21 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 09:13:22 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:13:22 INFO  Attempting to connect to the build server...
+2025.08.10 09:13:22 INFO  Found a Bloop server running
+2025.08.10 09:13:22 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:13:23 INFO  time: Connected to build server in 2.52s
+2025.08.10 09:13:22 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 09:13:23 INFO  time: Imported build in 0.62s
+2025.08.10 09:13:25 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 09:13:35 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+Aug 10, 2025 9:13:38 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 20
+2025.08.10 09:13:52 INFO  time: indexed workspace in 28s
+2025.08.10 09:13:56 INFO  time: code lens generation in 2.84s
+2025.08.10 09:13:56 INFO  time: code lens generation in 2.84s
+2025.08.10 09:13:56 INFO  time: code lens generation in 2.83s
+2025.08.10 09:13:56 INFO  time: code lens generation in 2.09s
+Aug 10, 2025 9:14:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 40
+2025.08.10 09:14:30 INFO  compiling microservice-actor-model (7 java sources)
+Aug 10, 2025 9:14:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 47
+2025.08.10 09:14:37 INFO  Note: C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java uses unchecked or unsafe operations.
+2025.08.10 09:14:37 INFO  Note: Recompile with -Xlint:unchecked for details.
+2025.08.10 09:14:41 INFO  time: compiled microservice-actor-model in 10s
+2025.08.10 09:19:46 INFO  Shutting down server
+2025.08.10 09:19:46 INFO  shutting down Metals
+2025.08.10 09:19:46 INFO  Shut down connection with build server.
+2025.08.10 09:19:47 INFO  Shut down connection with build server.
+2025.08.10 09:19:46 INFO  Exiting server
+2025.08.10 09:20:15 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 09:20:29 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 09:20:30 INFO  Attempting to connect to the build server...
+2025.08.10 09:20:30 INFO  Found a Bloop server running
+2025.08.10 09:20:31 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+Aug 10, 2025 9:20:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 2
+2025.08.10 09:20:31 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 09:20:31 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:20:31 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+Aug 10, 2025 9:20:32 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 9
+2025.08.10 09:20:31 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 09:20:32 INFO  Attempting to connect to the build server...
+2025.08.10 09:20:32 INFO  Found a Bloop server running
+2025.08.10 09:20:32 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:20:32 INFO  time: Connected to build server in 1.8s
+2025.08.10 09:20:32 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 09:20:33 INFO  time: Imported build in 0.31s
+2025.08.10 09:20:35 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 09:20:49 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+Aug 10, 2025 9:20:54 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 11
+Aug 10, 2025 9:20:54 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 13
+Aug 10, 2025 9:20:54 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 14
+Aug 10, 2025 9:20:54 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 15
+Aug 10, 2025 9:20:55 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 16
+2025.08.10 09:20:59 INFO  time: indexed workspace in 26s
+Aug 10, 2025 9:21:02 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 22
+2025.08.10 09:28:54 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:29:00 WARN  javac exited with exit code 1
+2025.08.10 09:29:00 INFO  time: compiled microservice-actor-model in 5.46s
+2025.08.10 09:29:08 INFO  Shutting down server
+2025.08.10 09:29:08 INFO  shutting down Metals
+2025.08.10 09:29:08 INFO  Shut down connection with build server.
+2025.08.10 09:29:08 INFO  Shut down connection with build server.
+2025.08.10 09:29:08 INFO  Exiting server
+2025.08.10 09:29:41 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 09:29:58 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 09:30:00 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 09:30:00 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 09:30:00 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+Aug 10, 2025 9:30:00 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 9
+Aug 10, 2025 9:30:01 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+2025.08.10 09:30:00 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 09:30:00 INFO  Attempting to connect to the build server...
+2025.08.10 09:30:00 INFO  Found a Bloop server running
+2025.08.10 09:30:03 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:30:03 INFO  Attempting to connect to the build server...
+2025.08.10 09:30:03 INFO  Found a Bloop server running
+2025.08.10 09:30:03 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 09:30:03 INFO  time: Connected to build server in 2.67s
+2025.08.10 09:30:03 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 09:30:03 INFO  time: Imported build in 0.6s
+2025.08.10 09:30:08 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+Aug 10, 2025 9:30:13 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 11
+Aug 10, 2025 9:30:14 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 13
+Aug 10, 2025 9:30:14 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 14
+Aug 10, 2025 9:30:14 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 15
+2025.08.10 09:30:22 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+2025.08.10 09:30:36 INFO  time: indexed workspace in 31s
+2025.08.10 09:30:36 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:30:43 WARN  javac exited with exit code 1
+2025.08.10 09:30:43 INFO  time: compiled microservice-actor-model in 6.87s
+2025.08.10 09:33:15 INFO  compiling microservice-actor-model (2 java sources)
+2025.08.10 09:33:20 INFO  time: compiled microservice-actor-model in 5.75s
+2025.08.10 09:33:20 INFO  compiling microservice-actor-model (2 java sources)
+2025.08.10 09:33:25 INFO  Note: C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java uses unchecked or unsafe operations.
+2025.08.10 09:33:25 INFO  Note: Recompile with -Xlint:unchecked for details.
+2025.08.10 09:33:25 INFO  time: compiled microservice-actor-model in 5.7s
+Aug 10, 2025 9:33:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 42
+Aug 10, 2025 9:33:32 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 45
+Aug 10, 2025 9:33:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 44
+Aug 10, 2025 9:33:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 50
+Aug 10, 2025 9:33:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 55
+Aug 10, 2025 9:34:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 71
+Aug 10, 2025 9:34:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 72
+2025.08.10 09:34:47 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:34:53 INFO  time: compiled microservice-actor-model in 5.75s
+Aug 10, 2025 9:35:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 136
+Aug 10, 2025 9:35:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 137
+Aug 10, 2025 9:35:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 160
+Aug 10, 2025 9:35:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 163
+Aug 10, 2025 9:35:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 165
+Aug 10, 2025 9:35:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 166
+Aug 10, 2025 9:35:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 164
+Aug 10, 2025 9:35:41 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 167
+Aug 10, 2025 9:35:41 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 168
+Aug 10, 2025 9:35:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 171
+Aug 10, 2025 9:35:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 172
+Aug 10, 2025 9:35:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 170
+Aug 10, 2025 9:35:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 173
+Aug 10, 2025 9:35:43 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 176
+Aug 10, 2025 9:35:44 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 178
+2025.08.10 09:37:06 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:37:10 WARN  javac exited with exit code 1
+Aug 10, 2025 9:37:10 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 198
+2025.08.10 09:37:10 INFO  time: compiled microservice-actor-model in 4.45s
+Aug 10, 2025 9:37:24 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 212
+Aug 10, 2025 9:37:24 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 215
+Aug 10, 2025 9:37:24 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 216
+Aug 10, 2025 9:37:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 223
+Aug 10, 2025 9:38:03 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 238
+Aug 10, 2025 9:38:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 241
+Aug 10, 2025 9:38:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 242
+Aug 10, 2025 9:38:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 245
+Aug 10, 2025 9:38:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 248
+Aug 10, 2025 9:38:24 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 261
+Aug 10, 2025 9:38:50 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 280
+Aug 10, 2025 9:39:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 293
+Aug 10, 2025 9:39:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 294
+2025.08.10 09:39:48 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:39:50 WARN  javac exited with exit code 1
+2025.08.10 09:39:50 INFO  time: compiled microservice-actor-model in 2.68s
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 316
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 317
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 318
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 319
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 320
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 321
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 322
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 323
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 324
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 325
+Aug 10, 2025 9:39:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 326
+Aug 10, 2025 9:40:13 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 339
+Aug 10, 2025 9:40:14 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 343
+Aug 10, 2025 9:40:15 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 344
+Aug 10, 2025 9:40:15 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 345
+Aug 10, 2025 9:40:15 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 346
+Aug 10, 2025 9:40:53 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 370
+Aug 10, 2025 9:41:17 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 384
+Aug 10, 2025 9:41:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 396
+Aug 10, 2025 9:41:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 398
+Aug 10, 2025 9:41:32 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 406
+Aug 10, 2025 9:41:41 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 413
+Aug 10, 2025 9:42:04 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 418
+2025.08.10 09:42:09 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:42:13 INFO  time: compiled microservice-actor-model in 3.97s
+Aug 10, 2025 9:42:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 458
+Aug 10, 2025 9:42:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 459
+Aug 10, 2025 9:42:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 464
+Aug 10, 2025 9:43:44 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 475
+Aug 10, 2025 9:44:02 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 539
+Aug 10, 2025 9:44:27 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 563
+Aug 10, 2025 9:44:53 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 581
+Aug 10, 2025 9:44:55 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 589
+2025.08.10 09:45:27 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:45:31 INFO  time: compiled microservice-actor-model in 3.8s
+Aug 10, 2025 9:45:32 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 620
+Aug 10, 2025 9:45:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 631
+Aug 10, 2025 9:45:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 628
+Aug 10, 2025 9:45:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 626
+Aug 10, 2025 9:45:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 633
+Aug 10, 2025 9:46:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 682
+Aug 10, 2025 9:46:59 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 718
+Aug 10, 2025 9:47:00 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 720
+Aug 10, 2025 9:47:00 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 721
+2025.08.10 09:47:48 INFO  compiling microservice-actor-model (1 java source)
+Aug 10, 2025 9:47:50 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 755
+2025.08.10 09:47:52 INFO  Note: C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java uses unchecked or unsafe operations.
+2025.08.10 09:47:52 INFO  Note: Recompile with -Xlint:unchecked for details.
+2025.08.10 09:47:52 INFO  time: compiled microservice-actor-model in 4.22s
+Aug 10, 2025 9:47:55 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 767
+Aug 10, 2025 9:47:56 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 771
+2025.08.10 09:48:40 WARN  Could not load snapshot text for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java
+2025.08.10 09:48:40 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 09:48:43 INFO  time: compiled microservice-actor-model in 3.58s
+2025.08.10 16:24:09 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 16:24:09 INFO  time: initialize in 0.32s
+2025.08.10 16:39:21 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 16:39:21 INFO  time: initialize in 0.16s
+2025.08.10 16:39:50 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 16:39:51 INFO  Attempting to connect to the build server...
+2025.08.10 16:39:51 INFO  No running Bloop server found, starting one.
+2025.08.10 16:40:04 INFO  Starting compilation server
+2025.08.10 16:40:13 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 16:40:20 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 16:40:23 INFO  Attempting to connect to the build server...
+2025.08.10 16:40:23 INFO  Found a Bloop server running
+2025.08.10 16:40:23 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 16:40:23 INFO  time: Connected to build server in 32s
+2025.08.10 16:40:23 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 16:40:24 INFO  time: Imported build in 0.74s
+2025.08.10 16:40:27 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 16:40:39 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+2025.08.10 16:40:57 INFO  time: indexed workspace in 32s
+2025.08.10 16:40:59 INFO  compiling microservice-actor-model (7 java sources)
+2025.08.10 16:41:06 INFO  time: compiled microservice-actor-model in 7.03s
+Aug 10, 2025 4:51:52 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 22
+Aug 10, 2025 4:51:52 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 23
+Aug 10, 2025 4:51:52 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 24
+2025.08.10 16:58:08 INFO  Shutting down server
+2025.08.10 16:58:08 INFO  shutting down Metals
+2025.08.10 16:58:08 INFO  Shut down connection with build server.
+2025.08.10 16:58:08 INFO  Shut down connection with build server.
+2025.08.10 16:58:08 INFO  Exiting server
+2025.08.10 17:03:42 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 17:03:43 INFO  time: initialize in 0.21s
+2025.08.10 17:03:52 INFO  Attempting to connect to the build server...
+2025.08.10 17:03:52 INFO  Found a Bloop server running
+2025.08.10 17:03:53 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:03:54 INFO  Attempting to connect to the build server...
+2025.08.10 17:03:54 INFO  Found a Bloop server running
+2025.08.10 17:03:54 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:03:54 INFO  time: Connected to build server in 1.66s
+2025.08.10 17:03:54 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 17:03:55 INFO  time: Imported build in 0.37s
+2025.08.10 17:03:57 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 17:04:08 INFO  QDox parse error in file:///C:/Task/microservice-actor-model/src/main/java/com/example/actors/Main.java (full report at: "C:\Task\microservice-actor-model\.metals\.reports\metals-full\2025-08-10\r_qdox-error_(microservice-actor-model)_08-52-34-433.md")
+2025.08.10 17:04:22 INFO  time: indexed workspace in 27s
+2025.08.10 17:17:38 INFO  time: code lens generation in 15s
+2025.08.10 17:17:38 INFO  time: code lens generation in 15s
+Aug 10, 2025 5:25:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 41
+Aug 10, 2025 5:25:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 40
+Aug 10, 2025 5:25:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 47
+Aug 10, 2025 5:25:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 48
+Aug 10, 2025 5:25:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 49
+Aug 10, 2025 5:25:54 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 53
+Aug 10, 2025 5:25:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 58
+Aug 10, 2025 5:25:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 62
+Aug 10, 2025 5:27:53 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 90
+Aug 10, 2025 5:28:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 108
+Aug 10, 2025 5:28:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 109
+Aug 10, 2025 5:28:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 111
+Aug 10, 2025 5:28:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 112
+Aug 10, 2025 5:28:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 113
+Aug 10, 2025 5:28:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 114
+Aug 10, 2025 5:28:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 116
+Aug 10, 2025 5:28:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 115
+Aug 10, 2025 5:28:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 119
+Aug 10, 2025 5:28:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 122
+Aug 10, 2025 5:28:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 125
+Aug 10, 2025 5:28:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 126
+Aug 10, 2025 5:28:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 127
+Aug 10, 2025 5:28:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 128
+Aug 10, 2025 5:28:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 130
+Aug 10, 2025 5:28:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 134
+Aug 10, 2025 5:28:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 133
+Aug 10, 2025 5:28:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 141
+Aug 10, 2025 5:32:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 155
+2025.08.10 17:33:08 INFO  Shutting down server
+2025.08.10 17:33:08 INFO  shutting down Metals
+2025.08.10 17:33:09 INFO  Shut down connection with build server.
+2025.08.10 17:33:09 INFO  Shut down connection with build server.
+2025.08.10 17:33:08 INFO  Exiting server
+2025.08.10 17:34:22 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 17:34:22 INFO  time: initialize in 0.19s
+2025.08.10 17:34:47 INFO  no build target found for C:\Task\microservice-actor-model\build.sbt. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 17:34:48 INFO  Attempting to connect to the build server...
+2025.08.10 17:34:50 INFO  Found a Bloop server running
+2025.08.10 17:34:51 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:34:52 INFO  Attempting to connect to the build server...
+2025.08.10 17:34:52 INFO  Found a Bloop server running
+2025.08.10 17:34:52 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:34:53 INFO  time: Connected to build server in 4.24s
+2025.08.10 17:34:52 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 17:34:54 INFO  time: Imported build in 1.07s
+Aug 10, 2025 5:34:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 5
+Aug 10, 2025 5:34:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 1
+2025.08.10 17:34:57 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+Aug 10, 2025 5:35:04 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+Aug 10, 2025 5:35:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 24
+2025.08.10 17:35:40 INFO  time: indexed workspace in 46s
+Aug 10, 2025 5:35:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 12
+Aug 10, 2025 5:35:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 28
+2025.08.10 17:35:51 INFO  time: code lens generation in 3.97s
+2025.08.10 17:35:51 INFO  time: code lens generation in 3.96s
+2025.08.10 17:35:51 INFO  time: code lens generation in 3.97s
+2025.08.10 17:35:51 INFO  time: code lens generation in 3.96s
+2025.08.10 17:35:51 INFO  time: code lens generation in 3.97s
+2025.08.10 17:35:51 INFO  time: code lens generation in 3.95s
+2025.08.10 17:35:51 INFO  time: code lens generation in 3.05s
+2025.08.10 17:41:55 INFO  Shutting down server
+2025.08.10 17:41:55 INFO  shutting down Metals
+2025.08.10 17:41:56 INFO  Shut down connection with build server.
+2025.08.10 17:41:56 INFO  Shut down connection with build server.
+2025.08.10 17:43:05 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 17:43:05 INFO  time: initialize in 0.3s
+2025.08.10 17:43:24 INFO  Attempting to connect to the build server...
+2025.08.10 17:43:24 INFO  Found a Bloop server running
+2025.08.10 17:43:26 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:43:27 INFO  Attempting to connect to the build server...
+2025.08.10 17:43:27 INFO  Found a Bloop server running
+2025.08.10 17:43:27 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:43:28 INFO  time: Connected to build server in 3.27s
+2025.08.10 17:43:27 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 17:43:29 INFO  time: Imported build in 0.79s
+2025.08.10 17:43:35 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 17:44:26 INFO  time: indexed workspace in 56s
+2025.08.10 17:51:17 INFO  Shutting down server
+2025.08.10 17:51:17 INFO  shutting down Metals
+2025.08.10 17:51:19 INFO  Shut down connection with build server.
+2025.08.10 17:51:19 INFO  Shut down connection with build server.
+2025.08.10 17:51:19 INFO  Exiting server
+2025.08.10 17:52:32 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 17:52:32 INFO  time: initialize in 0.11s
+2025.08.10 17:52:59 INFO  Attempting to connect to the build server...
+2025.08.10 17:52:59 INFO  Found a Bloop server running
+2025.08.10 17:53:01 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:53:02 INFO  Attempting to connect to the build server...
+2025.08.10 17:53:02 INFO  Found a Bloop server running
+2025.08.10 17:53:02 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 17:53:03 INFO  time: Connected to build server in 3.73s
+2025.08.10 17:53:03 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 17:53:05 INFO  time: Imported build in 0.68s
+2025.08.10 17:53:11 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+Aug 10, 2025 5:53:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 1
+Aug 10, 2025 5:53:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 4
+Aug 10, 2025 5:53:42 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 5
+Aug 10, 2025 5:53:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 11
+Aug 10, 2025 5:53:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 12
+2025.08.10 17:54:00 INFO  time: indexed workspace in 54s
+2025.08.10 17:54:06 INFO  time: code lens generation in 1.94s
+2025.08.10 17:54:06 INFO  time: code lens generation in 5.5s
+2025.08.10 17:54:06 INFO  time: code lens generation in 5.52s
+Aug 10, 2025 5:54:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 22
+Aug 10, 2025 5:58:02 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+Aug 10, 2025 6:04:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 27
+2025.08.10 18:04:39 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 18:04:46 INFO  time: compiled microservice-actor-model in 6.96s
+Aug 10, 2025 6:04:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 36
+Aug 10, 2025 6:05:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 52
+Aug 10, 2025 6:05:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 59
+Aug 10, 2025 6:11:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 68
+Aug 10, 2025 6:11:47 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 70
+2025.08.10 18:11:50 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 18:11:59 INFO  time: compiled microservice-actor-model in 9.21s
+2025.08.10 18:23:38 INFO  Shutting down server
+2025.08.10 18:23:38 INFO  shutting down Metals
+2025.08.10 18:23:40 INFO  Shut down connection with build server.
+2025.08.10 18:23:40 INFO  Shut down connection with build server.
+2025.08.10 18:24:17 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 18:24:17 INFO  time: initialize in 0.17s
+Aug 10, 2025 6:24:27 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+2025.08.10 18:24:31 INFO  Attempting to connect to the build server...
+2025.08.10 18:24:31 INFO  Found a Bloop server running
+2025.08.10 18:24:32 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:24:32 INFO  Attempting to connect to the build server...
+2025.08.10 18:24:32 INFO  Found a Bloop server running
+2025.08.10 18:24:33 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:24:32 INFO  time: Connected to build server in 1.83s
+2025.08.10 18:24:33 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 18:24:34 INFO  time: Imported build in 0.47s
+2025.08.10 18:24:36 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 18:25:09 INFO  time: indexed workspace in 35s
+Aug 10, 2025 6:28:00 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+Aug 10, 2025 6:28:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 3
+Aug 10, 2025 6:28:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 6
+Aug 10, 2025 6:28:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 8
+Aug 10, 2025 6:28:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+Aug 10, 2025 6:28:09 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+Aug 10, 2025 6:28:09 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+Aug 10, 2025 6:28:09 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 5
+Aug 10, 2025 6:28:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 12
+Aug 10, 2025 6:28:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 13
+Aug 10, 2025 6:28:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 14
+Aug 10, 2025 6:28:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 15
+Aug 10, 2025 6:28:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 16
+Aug 10, 2025 6:28:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 9
+2025.08.10 18:28:55 INFO  time: code lens generation in 1.37s
+2025.08.10 18:28:57 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 18:29:06 WARN  javac exited with exit code 1
+2025.08.10 18:29:06 INFO  time: compiled microservice-actor-model in 9.12s
+Aug 10, 2025 6:29:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 46
+2025.08.10 18:29:53 INFO  Shutting down server
+2025.08.10 18:29:53 INFO  shutting down Metals
+2025.08.10 18:29:53 INFO  Shut down connection with build server.
+2025.08.10 18:29:53 INFO  Shut down connection with build server.
+2025.08.10 18:29:53 INFO  Exiting server
+2025.08.10 18:30:32 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 18:30:32 INFO  time: initialize in 0.12s
+2025.08.10 18:30:52 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\Main.java. Using fallback presentation compiler.
+2025.08.10 18:30:54 INFO  Attempting to connect to the build server...
+2025.08.10 18:30:54 INFO  Found a Bloop server running
+2025.08.10 18:30:55 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:30:56 INFO  Attempting to connect to the build server...
+2025.08.10 18:30:56 INFO  Found a Bloop server running
+2025.08.10 18:30:56 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:30:55 INFO  time: Connected to build server in 2.36s
+2025.08.10 18:30:55 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 18:30:57 INFO  time: Imported build in 0.4s
+2025.08.10 18:31:04 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+Aug 10, 2025 6:31:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 7
+Aug 10, 2025 6:31:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 2
+Aug 10, 2025 6:31:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 4
+Aug 10, 2025 6:31:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 1
+2025.08.10 18:31:32 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 18:31:46 WARN  javac exited with exit code 1
+2025.08.10 18:31:46 INFO  time: compiled microservice-actor-model in 13s
+2025.08.10 18:31:52 INFO  time: indexed workspace in 55s
+2025.08.10 18:31:53 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 18:32:04 WARN  javac exited with exit code 1
+2025.08.10 18:32:04 INFO  time: compiled microservice-actor-model in 11s
+Aug 10, 2025 6:32:34 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+Aug 10, 2025 6:32:35 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 14
+Aug 10, 2025 6:32:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 23
+Aug 10, 2025 6:32:40 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 26
+Aug 10, 2025 6:33:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 31
+Aug 10, 2025 6:33:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 33
+Aug 10, 2025 6:33:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 35
+Aug 10, 2025 6:33:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 58
+Aug 10, 2025 6:33:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 59
+Aug 10, 2025 6:33:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 71
+Aug 10, 2025 6:33:54 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 81
+Aug 10, 2025 6:33:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 89
+Aug 10, 2025 6:34:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 105
+Aug 10, 2025 6:35:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 115
+2025.08.10 18:36:12 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 18:36:20 WARN  javac exited with exit code 1
+2025.08.10 18:36:20 INFO  time: compiled microservice-actor-model in 8.53s
+2025.08.10 18:37:09 INFO  Shutting down server
+2025.08.10 18:37:09 INFO  shutting down Metals
+2025.08.10 18:37:09 INFO  Shut down connection with build server.
+2025.08.10 18:37:09 INFO  Shut down connection with build server.
+2025.08.10 18:37:44 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 18:37:44 INFO  time: initialize in 0.14s
+2025.08.10 18:37:59 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\Main.java. Using fallback presentation compiler.
+2025.08.10 18:38:01 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\Main.java. Using fallback presentation compiler.
+2025.08.10 18:38:01 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\Main.java. Using fallback presentation compiler.
+Aug 10, 2025 6:38:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 6
+Aug 10, 2025 6:38:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 7
+2025.08.10 18:38:01 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\Main.java. Using fallback presentation compiler.
+2025.08.10 18:38:01 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\Main.java. Using fallback presentation compiler.
+2025.08.10 18:38:02 INFO  Attempting to connect to the build server...
+2025.08.10 18:38:02 INFO  Found a Bloop server running
+2025.08.10 18:38:04 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:38:04 INFO  Attempting to connect to the build server...
+2025.08.10 18:38:04 INFO  Found a Bloop server running
+2025.08.10 18:38:04 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:38:04 INFO  time: Connected to build server in 2.55s
+2025.08.10 18:38:04 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 18:38:04 INFO  time: Imported build in 0.44s
+2025.08.10 18:38:14 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+Aug 10, 2025 6:38:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+Aug 10, 2025 6:38:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 3
+Aug 10, 2025 6:38:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 5
+Aug 10, 2025 6:38:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 11
+Aug 10, 2025 6:38:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 1
+Aug 10, 2025 6:38:37 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 9
+2025.08.10 18:38:38 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 18:38:50 WARN  javac exited with exit code 1
+2025.08.10 18:38:50 INFO  time: compiled microservice-actor-model in 11s
+2025.08.10 18:38:55 INFO  time: indexed workspace in 49s
+Aug 10, 2025 6:39:51 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 13
+Aug 10, 2025 6:39:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 22
+Aug 10, 2025 6:39:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 24
+Aug 10, 2025 6:39:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 23
+Aug 10, 2025 6:42:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 33
+Aug 10, 2025 6:42:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 36
+Aug 10, 2025 6:42:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 40
+Aug 10, 2025 6:42:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 42
+Aug 10, 2025 6:42:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 43
+Aug 10, 2025 6:42:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 44
+Aug 10, 2025 6:42:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 47
+Aug 10, 2025 6:42:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 45
+Aug 10, 2025 6:42:30 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 57
+2025.08.10 18:42:33 INFO  Shutting down server
+2025.08.10 18:42:33 INFO  shutting down Metals
+2025.08.10 18:42:34 INFO  Shut down connection with build server.
+2025.08.10 18:42:34 INFO  Shut down connection with build server.
+2025.08.10 18:42:34 INFO  Exiting server
+2025.08.10 18:43:30 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 18:43:30 INFO  time: initialize in 0.18s
+2025.08.10 18:43:54 INFO  Attempting to connect to the build server...
+2025.08.10 18:43:54 INFO  Found a Bloop server running
+2025.08.10 18:43:55 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:43:59 INFO  Attempting to connect to the build server...
+2025.08.10 18:43:59 INFO  Found a Bloop server running
+2025.08.10 18:43:59 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:43:59 INFO  time: Connected to build server in 5.53s
+2025.08.10 18:43:59 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 18:44:01 INFO  time: Imported build in 0.79s
+2025.08.10 18:44:06 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 18:44:42 INFO  time: indexed workspace in 41s
+Aug 10, 2025 6:45:16 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+2025.08.10 18:47:39 INFO  compiling microservice-actor-model (1 java source)
+Aug 10, 2025 6:47:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 8
+2025.08.10 18:47:49 WARN  javac exited with exit code 1
+2025.08.10 18:47:49 INFO  time: compiled microservice-actor-model in 10s
+2025.08.10 18:55:48 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:55:47 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:55:48 WARN  scala-cli >= 0.1.3 not found in PATH, fetching and starting a JVM-based Scala CLI
+2025.08.10 18:55:53 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:55:53 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:56:10 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:56:13 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:56:15 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:56:16 INFO  Running List(C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\java.exe, -cp, C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\cli_3\1.8.5\cli_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\github\alexarchambault\case-app_3\2.1.0-M30\case-app_3-2.1.0-M30.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier-launcher_2.13\2.1.24\coursier-launcher_2.13-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier-proxy-setup\2.1.24\coursier-proxy-setup-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\publish\publish_3\0.4.3\publish_3-0.4.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\jimfs\jimfs\1.3.1\jimfs-1.3.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\jniutils\windows-jni-utils\0.3.3\windows-jni-utils-0.3.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\github\plokhotnyuk\jsoniter-scala\jsoniter-scala-core_3\2.13.5.2\jsoniter-scala-core_3-2.13.5.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\libsodiumjni\0.0.4\libsodiumjni-0.0.4.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\metaconfig-typesafe-config_3\0.16.0\metaconfig-typesafe-config_3-0.16.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\ai\kien\python-native-libs_3\0.2.4\python-native-libs_3-0.2.4.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-packager_2.13\0.1.33\scala-packager_2.13-0.1.33.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli-signing\cli_3\0.2.11\cli_3-0.2.11.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\slf4j\slf4j-nop\2.0.17\slf4j-nop-2.0.17.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\softwaremill\sttp\client3\core_3\3.11.0\core_3-3.11.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\ch\epfl\scala\scalafix-interfaces\0.14.3\scalafix-interfaces-0.14.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-library_3\3.3.6\scala3-library_3-3.3.6.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\build-module_3\1.8.5\build-module_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\config_3\1.8.5\config_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\scala3-graal_3\1.8.5\scala3-graal_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\specification-level_3\1.8.5\specification-level_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\sourcecode_3\0.4.3-M5\sourcecode_3-0.4.3-M5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\github\alexarchambault\case-app-annotations_3\2.1.0-M30\case-app-annotations_3-2.1.0-M30.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\github\alexarchambault\case-app-util_3\2.1.0-M30\case-app-util_3-2.1.0-M30.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\github\alexarchambault\scala-cli\tmp\zip-input-stream\0.1.1\zip-input-stream-0.1.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-library\2.13.16\scala-library-2.13.16.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier-cache_2.13\2.1.24\coursier-cache_2.13-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier-core_2.13\2.1.24\coursier-core_2.13-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\net\java\dev\jna\jna-platform\5.12.1\jna-platform-5.12.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\metaconfig-core_3\0.16.0\metaconfig-core_3-0.16.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\typesafe\config\1.4.3\config-1.4.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\modules\scala-collection-compat_3\2.13.0\scala-collection-compat_3-2.13.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\commons-io\commons-io\2.19.0\commons-io-2.19.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\cloud\tools\jib-core\0.27.3\jib-core-0.27.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\bouncycastle\bcpg-jdk18on\1.81\bcpg-jdk18on-1.81.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\bouncycastle\bcutil-jdk18on\1.81\bcutil-jdk18on-1.81.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli-signing\shared_3\0.2.11\shared_3-0.2.11.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\softwaremill\sttp\model\core_3\1.7.11\core_3-1.7.11.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\softwaremill\sttp\shared\core_3\1.3.22\core_3-1.3.22.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\softwaremill\sttp\shared\ws_3\1.3.22\ws_3-1.3.22.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\interface\1.0.28\interface-1.0.28.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\ow2\asm\asm\9.8\asm-9.8.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\java-class-name\java-class-name_3\0.1.8\java-class-name_3-0.1.8.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\semanticdb-shared_2.13\4.13.9\semanticdb-shared_2.13-4.13.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-native\test-runner_3\0.5.8\test-runner_3-0.5.8.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\os-lib_3\0.11.5\os-lib_3-0.11.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\pprint_3\0.9.3\pprint_3-0.9.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-env-nodejs_2.13\1.4.0\scalajs-env-nodejs_2.13-1.4.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-sbt-test-adapter_2.13\1.19.0\scalajs-sbt-test-adapter_2.13-1.19.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\swoval\file-tree-views\2.1.12\file-tree-views-2.1.12.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\zip-input-stream\zip-input-stream\0.1.3\zip-input-stream-0.1.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\options_3\1.8.5\options_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\directives_3\1.8.5\directives_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\scala-cli-bsp\1.8.5\scala-cli-bsp-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\test-runner_3\1.8.5\test-runner_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\tasty-lib_3\1.8.5\tasty-lib_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\github\alexarchambault\is-terminal\0.1.1\is-terminal-0.1.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\codehaus\plexus\plexus-archiver\4.10.0\plexus-archiver-4.10.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\codehaus\plexus\plexus-container-default\2.1.1\plexus-container-default-2.1.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\github\alexarchambault\windows-ansi\windows-ansi\0.0.6\windows-ansi-0.0.6.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\cache-util\2.1.24\cache-util-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier-util_2.13\2.1.24\coursier-util_2.13-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\github\alexarchambault\concurrent-reference-hash-map\1.1.0\concurrent-reference-hash-map-1.1.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\modules\scala-xml_2.13\2.3.0\scala-xml_2.13-2.3.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\metaconfig-pprint_3\0.16.0\metaconfig-pprint_3-0.16.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\typelevel\paiges-core_3\0.4.4\paiges-core_3-0.4.4.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-reflect\2.13.16\scala-reflect-2.13.16.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\cloud\tools\jib-build-plan\0.4.0\jib-build-plan-0.4.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\http-client\google-http-client\1.42.2\google-http-client-1.42.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\http-client\google-http-client-apache-v2\1.42.2\google-http-client-apache-v2-1.42.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\auth\google-auth-library-oauth2-http\1.10.0\google-auth-library-oauth2-http-1.10.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.2\jackson-datatype-jsr310-2.15.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\bouncycastle\bcprov-jdk18on\1.81\bcprov-jdk18on-1.81.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\jline\jline-terminal-jni\3.25.0\jline-terminal-jni-3.25.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\jline\jline-native\3.25.0\jline-native-3.25.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-compiler_3\3.3.6\scala3-compiler_3-3.3.6.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\scalameta_2.13\4.13.9\scalameta_2.13-4.13.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scalap\2.13.13\scalap-2.13.13.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\thesamet\scalapb\scalapb-runtime_2.13\0.11.15\scalapb-runtime_2.13-0.11.15.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-native\tools_3\0.5.8\tools_3-0.5.8.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-sbt\test-interface\1.0\test-interface-1.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\github\sbt\junit-interface\0.13.3\junit-interface-0.13.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\geny_3\1.1.1\geny_3-1.1.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\os-zip\0.11.5\os-zip-0.11.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\fansi_3\0.5.1\fansi_3-0.5.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-js-envs_2.13\1.4.0\scalajs-js-envs_2.13-1.4.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\ch\epfl\scala\bloop-config_2.13\2.3.2\bloop-config_2.13-2.3.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\core_3\1.8.5\core_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\using_directives\1.1.4\using_directives-1.1.4.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\virtuslab\scala-cli\build-macros_3\1.8.5\build-macros_3-1.8.5.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\ch\epfl\scala\bsp4j\2.1.1\bsp4j-2.1.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\javax\inject\javax.inject\1\javax.inject-1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\codehaus\plexus\plexus-utils\4.0.1\plexus-utils-4.0.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\codehaus\plexus\plexus-io\3.5.0\plexus-io-3.5.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\airlift\aircompressor\0.27\aircompressor-0.27.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\tukaani\xz\1.9\xz-1.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\github\luben\zstd-jni\1.5.6-3\zstd-jni-1.5.6-3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\codehaus\plexus\plexus-classworlds\2.6.0\plexus-classworlds-2.6.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\apache\xbean\xbean-reflect\3.7\xbean-reflect-3.7.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\fusesource\jansi\jansi\2.4.1\jansi-2.4.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\apache\httpcomponents\httpcore\4.4.15\httpcore-4.4.15.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\opencensus\opencensus-api\0.31.1\opencensus-api-0.31.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\opencensus\opencensus-contrib-http-util\0.31.1\opencensus-contrib-http-util-0.31.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\auto\value\auto-value-annotations\1.9\auto-value-annotations-1.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\auth\google-auth-library-credentials\1.10.0\google-auth-library-credentials-1.10.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\http-client\google-http-client-gson\1.42.2\google-http-client-gson-1.42.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\SJ-NET\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala3-interfaces\3.3.6\scala3-interfaces-3.3.6.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\tasty-core_3\3.3.6\tasty-core_3-3.3.6.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\modules\scala-asm\9.8.0-scala-1\scala-asm-9.8.0-scala-1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-sbt\compiler-interface\1.10.4\compiler-interface-1.10.4.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\parsers_2.13\4.13.9\parsers_2.13-4.13.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-lang\scala-compiler\2.13.13\scala-compiler-2.13.13.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\thesamet\scalapb\lenses_2.13\0.11.15\lenses_2.13-0.11.15.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\protobuf\protobuf-java\3.19.6\protobuf-java-3.19.6.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-native\nir_3\0.5.8\nir_3-0.5.8.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-native\util_3\0.5.8\util_3-0.5.8.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-logging_2.13\1.1.1\scalajs-logging_2.13-1.1.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\lihaoyi\unroll-annotation_2.13\0.1.12\unroll-annotation_2.13-0.1.12.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\ch\epfl\scala\bloop-rifle_2.13\2.0.13\bloop-rifle_2.13-2.0.13.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier-jvm_2.13\2.1.24\coursier-jvm_2.13-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\dependency_3\0.3.2\dependency_3-0.3.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\eclipse\jgit\org.eclipse.jgit\6.8.0.202311291450-r\org.eclipse.jgit-6.8.0.202311291450-r.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-js\scalajs-env-jsdom-nodejs_2.13\1.1.0\scalajs-env-jsdom-nodejs_2.13-1.1.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\eclipse\lsp4j\org.eclipse.lsp4j.generator\0.20.1\org.eclipse.lsp4j.generator-0.20.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\eclipse\lsp4j\org.eclipse.lsp4j.jsonrpc\0.20.1\org.eclipse.lsp4j.jsonrpc-0.20.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\grpc\grpc-context\1.27.2\grpc-context-1.27.2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scala-sbt\util-interface\1.10.4\util-interface-1.10.4.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\trees_2.13\4.13.9\trees_2.13-4.13.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\github\java-diff-utils\java-diff-utils\4.12\java-diff-utils-4.12.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\ch\epfl\scala\libdaemon_2.13\0.0.12\libdaemon_2.13-0.0.12.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\github\alexarchambault\scala-cli\snailgun\snailgun-core_2.13\0.4.1-sc2\snailgun-core_2.13-0.4.1-sc2.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier_2.13\2.1.24\coursier_2.13-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\io\get-coursier\coursier-env_2.13\2.1.24\coursier-env_2.13-2.1.24.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\com\googlecode\javaewah\JavaEWAH\1.2.3\JavaEWAH-1.2.3.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\eclipse\xtend\org.eclipse.xtend.lib\2.28.0\org.eclipse.xtend.lib-2.28.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\common_2.13\4.13.9\common_2.13-4.13.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\scalameta\io_2.13\4.13.9\io_2.13-4.13.9.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\eclipse\xtext\org.eclipse.xtext.xbase.lib\2.28.0\org.eclipse.xtext.xbase.lib-2.28.0.jar;C:\Users\SJ-NET\AppData\Local\Coursier\cache\v1\https\repo1.maven.org\maven2\org\eclipse\xtend\org.eclipse.xtend.lib.macro\2.28.0\org.eclipse.xtend.lib.macro-2.28.0.jar, scala.cli.ScalaCli, bsp, --workspace, Z:\Documentos\.metals-scala-cli, --semantic-db-source-root, Z:\Documentos, Z:\Documentos\test.scala)
+2025.08.10 18:56:16 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at Z:\Documentos\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 18:56:20 INFO  no build target found for Z:\Documentos\test.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.08.10 18:56:26 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-compiler_3/3.7.2/scala3-compiler_3-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-compiler_3/3.7.2/scala3-compiler_3-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/tasty-core_3/3.7.2/tasty-core_3-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.7.2/scala3-library_3-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-interfaces/3.7.2/scala3-interfaces-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/tasty-core_3/3.7.2/tasty-core_3-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-sbt/compiler-interface/1.10.7/compiler-interface-1.10.7.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-interfaces/3.7.2/scala3-interfaces-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.7.2/scala3-library_3-3.7.2.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-sbt/compiler-interface/1.10.7/compiler-interface-1.10.7.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-parent/3.29.0/jline-parent-3.29.0.pom
+2025.08.10 18:56:28 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-parent/3.29.0/jline-parent-3.29.0.pom
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-native/3.29.0/jline-native-3.29.0.pom
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-native/3.29.0/jline-native-3.29.0.pom
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-interfaces/3.7.2/scala3-interfaces-3.7.2.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/tasty-core_3/3.7.2/tasty-core_3-3.7.2.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-compiler_3/3.7.2/scala3-compiler_3-3.7.2.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-sbt/compiler-interface/1.10.7/compiler-interface-1.10.7.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-native/3.29.0/jline-native-3.29.0.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-interfaces/3.7.2/scala3-interfaces-3.7.2.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/tasty-core_3/3.7.2/tasty-core_3-3.7.2.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-sbt/compiler-interface/1.10.7/compiler-interface-1.10.7.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.7.2/scala3-library_3-3.7.2.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.jar
+2025.08.10 18:56:29 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/jline/jline-native/3.29.0/jline-native-3.29.0.jar
+2025.08.10 18:56:31 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.7.2/scala3-library_3-3.7.2.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-compiler_3/3.7.2/scala3-compiler_3-3.7.2.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.7.2/scala3-sbt-bridge-3.7.2.pom
+2025.08.10 18:56:35 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.7.2/scala3-sbt-bridge-3.7.2.pom
+2025.08.10 18:56:35 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.7.2/scala3-sbt-bridge-3.7.2.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.7.2/scala3-sbt-bridge-3.7.2.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.7.2/scala3-library_3-3.7.2-sources.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.16/scala-library-2.13.16-sources.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.7.2/scala3-library_3-3.7.2-sources.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.16/scala-library-2.13.16-sources.jar
+2025.08.10 18:56:35 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.pom
+2025.08.10 18:56:35 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.pom
+2025.08.10 18:56:35 INFO  Scala CLI: Downloading https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.jar
+2025.08.10 18:56:37 INFO  Scala CLI: Downloaded https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.jar
+2025.08.10 18:56:38 INFO  Connected to Scala CLI server v1.8.5
+2025.08.10 18:56:40 INFO  compiling _73606b822d-12562f86f7 (1 scala source)
+2025.08.10 18:56:50 INFO  time: indexed workspace in 11s
+2025.08.10 18:56:52 INFO  time: compiled _73606b822d-12562f86f7 in 11s
+2025.08.10 18:56:52 INFO  compiling _73606b822d-12562f86f7 (1 scala source)
+2025.08.10 18:56:54 INFO  time: compiled _73606b822d-12562f86f7 in 1.28s
+2025.08.10 18:56:55 INFO  compiling _73606b822d-12562f86f7 (1 scala source)
+2025.08.10 18:56:57 INFO  time: compiled _73606b822d-12562f86f7 in 1.08s
+2025.08.10 18:56:57 INFO  Scala CLI started for Z:\Documentos\test.scala
+2025.08.10 18:57:01 INFO  time: code lens generation in 6.77s
+2025.08.10 18:57:01 INFO  time: code lens generation in 3.72s
+2025.08.10 18:59:16 INFO  Shutting down server
+2025.08.10 18:59:16 INFO  shutting down Metals
+2025.08.10 18:59:16 INFO  Shut down connection with build server.
+2025.08.10 18:59:16 INFO  Shut down connection with build server.
+2025.08.10 18:59:16 INFO  Exiting server
+2025.08.10 18:59:47 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 19:00:04 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+2025.08.10 19:00:06 INFO  Attempting to connect to the build server...
+2025.08.10 19:00:06 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+Aug 10, 2025 7:00:07 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 2
+Aug 10, 2025 7:00:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 4
+2025.08.10 19:00:08 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+Aug 10, 2025 7:00:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 1
+2025.08.10 19:00:08 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+2025.08.10 19:00:08 INFO  Found a Bloop server running
+Aug 10, 2025 7:00:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 9
+2025.08.10 19:00:08 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+2025.08.10 19:00:08 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+Aug 10, 2025 7:00:09 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 13
+2025.08.10 19:00:09 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 19:00:09 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+2025.08.10 19:00:09 INFO  Attempting to connect to the build server...
+2025.08.10 19:00:09 INFO  Found a Bloop server running
+2025.08.10 19:00:09 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+2025.08.10 19:00:09 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 19:00:09 INFO  time: Connected to build server in 2.94s
+2025.08.10 19:00:09 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 19:00:09 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\lambda\LambdaHandler.java. Using fallback presentation compiler.
+Aug 10, 2025 7:00:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 14
+Aug 10, 2025 7:00:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 15
+2025.08.10 19:00:10 INFO  time: Imported build in 0.65sAug 10, 2025 7:00:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 11
+
+Aug 10, 2025 7:00:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 8
+2025.08.10 19:00:15 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+Aug 10, 2025 7:00:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 3
+Aug 10, 2025 7:00:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 16
+Aug 10, 2025 7:00:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+Aug 10, 2025 7:00:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 18
+Aug 10, 2025 7:00:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 17
+Aug 10, 2025 7:00:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 12
+2025.08.10 19:00:46 INFO  time: indexed workspace in 35s
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 19
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 20
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 21
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 23
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 24
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 30
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 26
+Aug 10, 2025 7:00:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 25
+2025.08.10 19:00:50 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 19:01:00 WARN  javac exited with exit code 1
+2025.08.10 19:01:00 INFO  time: compiled microservice-actor-model in 11s
+Aug 10, 2025 7:01:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 35
+Aug 10, 2025 7:01:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 28
+Aug 10, 2025 7:01:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 34
+Aug 10, 2025 7:01:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 32
+Aug 10, 2025 7:01:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 27
+Aug 10, 2025 7:01:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 37
+Aug 10, 2025 7:01:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 43
+Aug 10, 2025 7:01:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 48
+2025.08.10 19:01:15 INFO  time: code lens generation in 1.86s
+Aug 10, 2025 7:01:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 49
+Aug 10, 2025 7:01:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 50
+Aug 10, 2025 7:01:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 51
+Aug 10, 2025 7:01:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 54
+2025.08.10 19:01:27 INFO  Shutting down server
+2025.08.10 19:01:27 INFO  shutting down Metals
+2025.08.10 19:01:28 INFO  Shut down connection with build server.
+2025.08.10 19:01:28 INFO  Shut down connection with build server.
+2025.08.10 19:01:27 INFO  Exiting server
+2025.08.10 19:02:33 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 19:02:34 INFO  time: initialize in 0.2s
+2025.08.10 19:02:55 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\SupervisorActor.java. Using fallback presentation compiler.
+2025.08.10 19:02:56 INFO  Attempting to connect to the build server...
+2025.08.10 19:02:56 INFO  Found a Bloop server running
+2025.08.10 19:02:57 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 19:02:57 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\SupervisorActor.java. Using fallback presentation compiler.
+Aug 10, 2025 7:02:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 5
+Aug 10, 2025 7:02:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 2
+Aug 10, 2025 7:02:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 1
+Aug 10, 2025 7:02:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 6
+2025.08.10 19:02:58 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\SupervisorActor.java. Using fallback presentation compiler.
+2025.08.10 19:02:58 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+2025.08.10 19:02:58 INFO  Attempting to connect to the build server...
+2025.08.10 19:02:58 INFO  no build target found for C:\Task\microservice-actor-model\src\main\java\com\example\actors\WorkerActor.java. Using fallback presentation compiler.
+Aug 10, 2025 7:02:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 8
+Aug 10, 2025 7:02:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 13
+2025.08.10 19:02:58 INFO  Found a Bloop server running
+2025.08.10 19:02:58 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 19:02:59 INFO  time: Connected to build server in 2.51s
+2025.08.10 19:02:58 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 19:02:59 INFO  time: Imported build in 0.47s
+2025.08.10 19:03:05 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+2025.08.10 19:03:38 INFO  time: indexed workspace in 38s
+2025.08.10 19:03:39 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 19:03:51 WARN  javac exited with exit code 1
+2025.08.10 19:03:51 INFO  time: compiled microservice-actor-model in 12s
+Aug 10, 2025 7:04:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 31
+2025.08.10 19:04:31 INFO  time: code lens generation in 7.4s
+Aug 10, 2025 7:04:35 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 39
+Aug 10, 2025 7:06:36 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+Aug 10, 2025 7:06:38 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFORMACIÓN: Unsupported notification method: $/setTrace
+2025.08.10 19:07:15 INFO  Shutting down server
+2025.08.10 19:07:15 INFO  shutting down Metals
+2025.08.10 19:07:16 INFO  Shut down connection with build server.
+2025.08.10 19:07:16 INFO  Shut down connection with build server.
+2025.08.10 19:07:15 INFO  Exiting server
+2025.08.10 19:08:08 INFO  Started: Metals version 1.6.2 in folders 'C:\Task\microservice-actor-model' for client Visual Studio Code 1.103.0.
+2025.08.10 19:08:08 INFO  time: initialize in 0.29s
+2025.08.10 19:08:30 INFO  Attempting to connect to the build server...
+2025.08.10 19:08:30 INFO  Found a Bloop server running
+2025.08.10 19:08:32 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 19:08:33 INFO  Attempting to connect to the build server...
+2025.08.10 19:08:33 INFO  Found a Bloop server running
+2025.08.10 19:08:33 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Task\microservice-actor-model\project\.metals\bsp.trace.json or C:\Users\SJ-NET\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2025.08.10 19:08:33 INFO  time: Connected to build server in 3.58s
+2025.08.10 19:08:33 INFO  Connected to Build server: Bloop v2.0.13
+2025.08.10 19:08:35 INFO  time: Imported build in 0.67s
+2025.08.10 19:08:39 WARN  2.13.10 is no longer supported in the current Metals versions, using the last known supported version 1.3.3
+Aug 10, 2025 7:08:49 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 1
+2025.08.10 19:08:52 INFO  compiling microservice-actor-model (1 java source)
+2025.08.10 19:09:09 WARN  javac exited with exit code 1
+2025.08.10 19:09:09 INFO  time: compiled microservice-actor-model in 17s
+Aug 10, 2025 7:09:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 10
+Aug 10, 2025 7:09:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 17
+Aug 10, 2025 7:09:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 18
+Aug 10, 2025 7:09:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 19
+2025.08.10 19:09:27 INFO  time: indexed workspace in 52s
+2025.08.10 19:09:27 INFO  compiling microservice-actor-model (1 java source)
+Aug 10, 2025 7:09:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 15
+Aug 10, 2025 7:09:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 20
+Aug 10, 2025 7:09:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 21
+Aug 10, 2025 7:09:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 23
+2025.08.10 19:09:34 WARN  javac exited with exit code 1
+2025.08.10 19:09:34 INFO  time: compiled microservice-actor-model in 7.22s
+2025.08.10 19:09:36 INFO  time: code lens generation in 1.58s
+2025.08.10 19:09:36 INFO  time: code lens generation in 1.6s
+Aug 10, 2025 7:09:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 26
+Aug 10, 2025 7:10:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+ADVERTENCIA: Unmatched cancel notification for request id 38
+2025.08.10 19:29:04 INFO  Shutting down server
+2025.08.10 19:29:04 INFO  shutting down Metals
+2025.08.10 19:29:05 INFO  Shut down connection with build server.
+2025.08.10 19:29:05 INFO  Shut down connection with build server.

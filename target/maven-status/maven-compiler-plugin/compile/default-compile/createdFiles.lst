@@ -1,0 +1,7 @@
+com\example\actors\Main.class
+com\example\actors\WorkerActor.class
+com\example\actors\WorkMessage.class
+com\example\actors\SupervisorActor.class
+com\example\actors\FailureMessage.class
+com\example\actors\lambda\LambdaHandler.class
+com\example\actors\ResultMessage.class

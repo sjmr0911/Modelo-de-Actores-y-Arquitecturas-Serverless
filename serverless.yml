@@ -1,0 +1,20 @@
+service: microservice-actor-model
+frameworkVersion: '3'
+
+provider:
+  name: aws
+  runtime: java17
+  region: us-east-1
+  memorySize: 512
+  timeout: 30
+
+package:
+  artifact: target/microservice-actor-model-1.0-SNAPSHOT.jar
+
+functions:
+  actorModel:
+    handler: com.example.actors.LambdaHandler::handleRequest
+    events:
+      - httpApi:
+          path: /process
+          method: post
